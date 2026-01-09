@@ -5,6 +5,7 @@ Program: Bioinformatics and Computational Biology Specialist
 Year of Study: 4
 Email: <wendy.wan@mail.utoronto.ca>
 
-#Journal
+# Journal
+
 Read the following entries to my journal:
 * [[Docker]]
