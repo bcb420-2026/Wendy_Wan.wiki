@@ -1,10 +1,10 @@
 # Docker!
 
 ## Terms
-Container - Instance of an image.
-Image -  Container blueprint.
-Volumes - Mechanisms to store results from a container. 
-Port forwarding - Open communication by mapping a port in the container to the host.
+Container - Instance of an image.  
+Image -  Container blueprint.  
+Volumes - Mechanisms to store results from a container.  
+Port forwarding - Open communication by mapping a port in the container to the host.  
 
 ### Dockerfile
 set of commands to create the image.  
