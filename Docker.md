@@ -8,7 +8,7 @@ Port forwarding - Open communication by mapping a port in the container to the h
 set of commands to create the image.  
 
 Commands include:
-* FROM - which operatiing system to start from. What is your base.
+* FROM - which operating system to start from. What is your base.
 * RUN - execute a given command
 * COPY - copy local files into the new container
 * CMD - to specify default parameters for the container
