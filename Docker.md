@@ -1,5 +1,3 @@
-# Docker!
-
 ## Terms
 Container - Instance of an image.  
 Image -  Container blueprint.  
