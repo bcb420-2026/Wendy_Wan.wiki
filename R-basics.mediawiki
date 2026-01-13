@@ -4,42 +4,42 @@ material
 == Experimenting with RStudio ==
 Below documents the experimentation with various functionalities of RStudio:
 
-<h4> Open a window that lists the packages that are installed on your computer </h4>
+''' Open a window that lists the packages that are installed on your computer '''
 <pre>
 library()
 </pre>
 
-<h4> Show which packages are currently loaded </h4>
+''' Show which packages are currently loaded '''
 <pre>
 search()
 </pre>
 
-<h4> Install a package and load for session </h4>
+''' Install a package and load for session '''
 <pre>
 install.packages("seqinr",repos="https://cran.rstudio.com/")
 </pre>
 
-<h4> Launch a new window with package info </h4>
+''' Launch a new window with package info '''
 <pre>
 library(help="seqinr")
 </pre>
 
-<h4> List all the functions available in a package </h4>
+''' List all the functions available in a package '''
 <pre>
 ls("package:seqinr")
 </pre>
 
-<h4> Open the method description for example method <code>a</code> in the Help pane </h4>
+''' Open the method description for example method <code>a</code> in the Help pane '''
 <pre>
 ?seqinr::a
 </pre>
 
-<h4> Run a function </h4>
+''' Run a function '''
 <pre>
 seqinr::a("Tyr")
 </pre>
 
-<h4> Example </h4>
+''' Example '''
 <pre>
 seqinr::words(3, c("A", "G", "C", "U"))
 </pre>
