@@ -1,0 +1,33 @@
+== Terms ==
+'''Container''' - Instance of an image.  
+'''Image''' -  Container blueprint.  
+'''Volumes''' - Mechanisms to store results from a container.  
+'''Port forwarding''' - Open communication by mapping a port in the container to the host.  
+
+=== Dockerfile ===
+set of commands to create the image.  
+
+Commands include:
+* FROM - which operating system to start from. What is your base.
+* RUN - execute a given command
+* COPY - copy local files into the new container
+* CMD - to specify default parameters for the container
+* ENTRYPOINT - specify scripts to be run at image creation
+
+== Links ==
+
+[https://hub.docker.com/| Docker Hub] - Repo of Docker images
+
+=== Instances ===
+
+[https://rocker-project.org/| Rocker] - Docker instance configured to run R and Rstudio and various other flavours.  
+[https://www.bioconductor.org/help/docker/| Bioc] - docker instance configured to run R and contain different sets of commonly used Bioconductor packages.
+
+== How to setup ==
+
+# Pull bcb420 docker image:
+#: <code>docker pull risserlin/bcb420-base-image:winter2026</code>
+# Run the docker container:
+#: <code>docker run -e PASSWORD=changeit  -v ${pwd}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2026</code>
+#: ''note: changed <code>"$(pwd)"</code> to <code>${pwd}</code>''
+# Access '''''http://localhost:8787/''''' through the browser and sign into the R Studio server
