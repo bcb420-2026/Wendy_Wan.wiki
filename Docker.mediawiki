@@ -3,7 +3,8 @@
 
 '''Image''' -  Container blueprint.
 
-'''Volumes''' - Mechanisms to store results from a container.
+'''Volumes''' - Mechanisms to store results from a container. 
+* use the <code>-v</code> parameter to specify the exact path of the directory you want to map to your container.
 
 '''Port forwarding''' - Open communication by mapping a port in the container to the host.
 
