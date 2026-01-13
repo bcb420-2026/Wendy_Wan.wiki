@@ -1,0 +1,4 @@
+This journal entry is a documentation of my progress working through the R basics 
+material
+
+=== Task 2.2.3 ===
