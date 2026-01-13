@@ -29,6 +29,6 @@ Pull bcb420 docker image:
 `docker pull risserlin/bcb420-base-image:winter2026`  
 
 Run the docker container:  
-`docker run -e PASSWORD=changeit  -v ${pwd}":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2026`
+`docker run -e PASSWORD=changeit  -v ${pwd}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2026`
 
 _note: changed `"$(pwd)"` to `${pwd}`_
