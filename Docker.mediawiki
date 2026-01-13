@@ -32,5 +32,5 @@ Commands include:
 #: <code>docker pull risserlin/bcb420-base-image:winter2026</code>
 # Run the docker container:
 #: <code>docker run -e PASSWORD=changeit  -v ${pwd}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2026</code>
-#: ''note: changed <code>"$(pwd)"</code> to <code>${pwd}</code>''
+#: ''note: changed <code>"$(pwd)"</code> to <code>${pwd}</code> for Windows OS''
 # Access '''''http://localhost:8787/''''' through the browser and sign into the R Studio server
