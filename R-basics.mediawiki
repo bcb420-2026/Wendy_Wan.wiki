@@ -1,4 +1,57 @@
 This journal entry is a documentation of my progress working through the R basics 
 material
 
-=== Task 2.2.3 ===
+== Experimenting with RStudio ==
+Below documents the experimentation with various functionalities of RStudio:
+
+<h4> Open a window that lists the packages that are installed on your computer </h4>
+<pre>
+library()
+</pre>
+
+<h4> Show which packages are currently loaded </h4>
+<pre>
+search()
+</pre>
+
+<h4> Install a package and load for session </h4>
+<pre>
+install.packages("seqinr",repos="https://cran.rstudio.com/")
+</pre>
+
+<h4> Launch a new window with package info </h4>
+<pre>
+library(help="seqinr")
+</pre>
+
+<h4> List all the functions available in a package </h4>
+<pre>
+ls("package:seqinr")
+</pre>
+
+<h4> Open the method description for example method <code>a</code> in the Help pane </h4>
+<pre>
+?seqinr::a
+</pre>
+
+<h4> Run a function </h4>
+<pre>
+seqinr::a("Tyr")
+</pre>
+
+<h4> Example </h4>
+<pre>
+seqinr::words(3, c("A", "G", "C", "U"))
+</pre>
+<pre>
+ [1] "AAA" "AAG" "AAC" "AAU" "AGA" "AGG" "AGC"
+ [8] "AGU" "ACA" "ACG" "ACC" "ACU" "AUA" "AUG"
+[15] "AUC" "AUU" "GAA" "GAG" "GAC" "GAU" "GGA"
+[22] "GGG" "GGC" "GGU" "GCA" "GCG" "GCC" "GCU"
+[29] "GUA" "GUG" "GUC" "GUU" "CAA" "CAG" "CAC"
+[36] "CAU" "CGA" "CGG" "CGC" "CGU" "CCA" "CCG"
+[43] "CCC" "CCU" "CUA" "CUG" "CUC" "CUU" "UAA"
+[50] "UAG" "UAC" "UAU" "UGA" "UGG" "UGC" "UGU"
+[57] "UCA" "UCG" "UCC" "UCU" "UUA" "UUG" "UUC"
+[64] "UUU"
+</pre>
