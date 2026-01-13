@@ -55,3 +55,66 @@ seqinr::words(3, c("A", "G", "C", "U"))
 [57] "UCA" "UCG" "UCC" "UCU" "UUA" "UUG" "UUC"
 [64] "UUU"
 </pre>
+
+== Setup R to work with it ==
+''Estimated: 2h, Actual: 1.5h, Start Date: 2025-01-13, End Date: 2025-01-13''
+
+<h3>Course Folder</h3>
+When writing a Windows path in an R command, you have to use the "wrong" forward slash - "/" - to separate directories and files. Backslashes - "\" - work as escape characters.
+
+'''Example'''
+<pre>
+“C:/Users/Wendy/Documents/BCB420” # Correct!
+</pre>
+
+<h3>Working Directory</h3>
+Execute the command <code>getwd()</code> to list what the Working Directory is currently set to.
+
+'''Example'''
+<pre>
+getwd()
+</pre>
+<pre>
+## [1] "/home/rstudio/projects"
+</pre>
+
+''Note: R uses a default working directory, which is assumed if no path is specified. This working directory for R is either the directory in which the R-program has been installed, or some other directory, that has been defined in a startup script, or specifically defined with the command setwd(“”) at any time''
+
+Execute the command <code>setwd()</code> to define the “Working Directory” into a project specific directory to put all your R-input and output files. 
+
+'''Example'''
+<pre>
+setwd("/home/rstudio/projects")
+</pre>
+
+''Note: On Windows the ~ tilde is a shorthand for the directory in which R is installed, not the user’s home directory.''
+
+<h3>.Rprofile</h3>
+.Rprofile is a script in the user's home directory that is executed automatically on startup. It allows you to start off in your working directory right away when you start up R, instead of typing the setwd() command.
+
+Other items that may go into the .Rprofile script could be:
+* libraries that you often use
+* constants that are not automatically defined
+* functions that you would like to preload.
+
+<h3>The "Workspace"</h3>
+During an R session, R objects and loaded packages and scripts are stored in the "Workspace". When you quit R you have the option to save the Workspace; it will then be restored in your next session. Restoring the Workspace from a previous state is '''not''' recommended. There may be overlapping and potentially conflicting behaviour of startup script and Workspace restore.
+
+Recommendations:
+* Never save the Workspace
+* Always work from scripts
+* If some objects are expensive to compute, you can always <code>save()</code> and later <code>load()</code> them explicitly in a .RData file.
+
+== Console, Scripts and Notebooks ==
+''Estimated: 0.5h, Actual: 0.25h, Start Date: 2025-01-13, End Date: 2025-01-13''
+
+== Getting help for R ==
+''Estimated: 1h, Actual: h, Start Date: 2025-01-13, End Date: 2025-01-13''
+
+<h3>R help</h3>
+'''Getting the correct name of a function''': Type the first three characters of a function name and use RStudio’s autocomplete mechanism.
+
+'''Getting the parameters of a function''': Hover the cursor over the function name in the script pan or the command line in the console.
+
+'''For more detailed information''': Use the <code>help()</code> function in R. <code>?<function name></code> is a shorthand for the same thing.
+
