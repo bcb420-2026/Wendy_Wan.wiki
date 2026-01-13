@@ -1,8 +1,11 @@
 == Terms ==
-'''Container''' - Instance of an image.  
-'''Image''' -  Container blueprint.  
-'''Volumes''' - Mechanisms to store results from a container.  
-'''Port forwarding''' - Open communication by mapping a port in the container to the host.  
+'''Container''' - Instance of an image.
+
+'''Image''' -  Container blueprint.
+
+'''Volumes''' - Mechanisms to store results from a container.
+
+'''Port forwarding''' - Open communication by mapping a port in the container to the host.
 
 === Dockerfile ===
 set of commands to create the image.  
@@ -29,5 +32,4 @@ Commands include:
 #: <code>docker pull risserlin/bcb420-base-image:winter2026</code>
 # Run the docker container:
 #: <code>docker run -e PASSWORD=changeit  -v ${pwd}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2026</code>
-#: ''note: changed <code>"$(pwd)"</code> to <code>${pwd}</code>''
 # Access '''''http://localhost:8787/''''' through the browser and sign into the R Studio server
