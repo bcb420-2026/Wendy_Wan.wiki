@@ -26,18 +26,23 @@ Commands include:
 
 ## 2. Links
 
-[https://hub.docker.com/| Docker Hub] - Repo of Docker images
+[Docker Hub](https://hub.docker.com/) - Repo of Docker images
 
 ### Instances
 
-[https://rocker-project.org/| Rocker] - Docker instance configured to run R and Rstudio and various other flavours.  
-[https://www.bioconductor.org/help/docker/| Bioc] - docker instance configured to run R and contain different sets of commonly used Bioconductor packages.
+[Rocker](https://rocker-project.org/) - Docker instance configured to run R and Rstudio and various other flavours.  
+[Bioc](https://www.bioconductor.org/help/docker/) - docker instance configured to run R and contain different sets of commonly used Bioconductor packages.
 
 ## 3. How to setup
 
-# Pull bcb420 docker image:
-#: <code>docker pull risserlin/bcb420-base-image:winter2026</code>
-# Run the docker container:
-#: <code>docker run -e PASSWORD=changeit  -v ${pwd}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2026</code>
-#: ''note: changed <code>"$(pwd)"</code> to <code>${pwd}</code> for Windows OS''
-# Access '''''http://localhost:8787/''''' through the browser and sign into the R Studio server
+1. Pull bcb420 docker image:
+
+&emsp;&emsp;`docker pull risserlin/bcb420-base-image:winter2026`
+
+2. Run the docker container:
+
+&emsp;&emsp;`docker run -e PASSWORD=changeit  -v ${pwd}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2026`
+
+&emsp;&emsp;_note: changed <code>"$(pwd)"</code> to <code>${pwd}</code> for Windows OS_
+
+3. Access [http://localhost:8787/](http://localhost:8787/) through the browser and sign into the R Studio server
