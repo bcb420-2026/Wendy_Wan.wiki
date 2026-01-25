@@ -1,14 +1,20 @@
-== Terms ==
-'''Container''' - Instance of an image.
+## About
+This entry details the important terms and methods to set up a Docker container for BCB420. Sections Include:
+* [1. Terms](#1-terms)
+* [2. Links](#2-links)
+* [3. How to setup](#3-how-to-setup)
 
-'''Image''' -  Container blueprint.
+## 1. Terms
+**Container** - Instance of an image.
 
-'''Volumes''' - Mechanisms to store results from a container. 
-* use the <code>-v</code> parameter to specify the exact path of the directory you want to map to your container.
+**Image** -  Container blueprint.
 
-'''Port forwarding''' - Open communication by mapping a port in the container to the host.
+**Volumes** - Mechanisms to store results from a container. 
+* Use the <code>-v</code> parameter to specify the exact path of the directory you want to map to your container.
 
-=== Dockerfile ===
+**Port forwarding** - Open communication by mapping a port in the container to the host.
+
+###  Dockerfile
 set of commands to create the image.  
 
 Commands include:
@@ -18,16 +24,16 @@ Commands include:
 * CMD - to specify default parameters for the container
 * ENTRYPOINT - specify scripts to be run at image creation
 
-== Links ==
+## 2. Links
 
 [https://hub.docker.com/| Docker Hub] - Repo of Docker images
 
-=== Instances ===
+### Instances
 
 [https://rocker-project.org/| Rocker] - Docker instance configured to run R and Rstudio and various other flavours.  
 [https://www.bioconductor.org/help/docker/| Bioc] - docker instance configured to run R and contain different sets of commonly used Bioconductor packages.
 
-== How to setup ==
+## 3. How to setup
 
 # Pull bcb420 docker image:
 #: <code>docker pull risserlin/bcb420-base-image:winter2026</code>
