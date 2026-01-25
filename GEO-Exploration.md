@@ -1,4 +1,4 @@
-Estimated: 5h, Actual: 7h, Start Date: 2025-01-24, End Date: 2025-01-25
+Estimated: 5h, Actual: 8h, Start Date: 2025-01-24, End Date: 2025-01-25
 
 ## About
 This entry outlines the process for completing the [**GEOmetadb Tutorial**](https://github.com/bcb420-2026/Exercise_Finding_Expression_data). Main sections include:
