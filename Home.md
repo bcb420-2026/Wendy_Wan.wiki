@@ -11,3 +11,4 @@ Email: <wendy.wan@mail.utoronto.ca>
 Read the following entries to my journal:
 * [[Docker]]
 * [[R Basics]]
+* [[GEO Exploration]]
