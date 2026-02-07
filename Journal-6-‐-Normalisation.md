@@ -1,4 +1,4 @@
-_Estimated: 2h, Actual: , Start Date: 2025-02-07, End Date: 2025-02-07_
+_Estimated: 2h, Actual: 2.5h, Start Date: 2025-02-07, End Date: 2025-02-07_
 
 ## About
 
