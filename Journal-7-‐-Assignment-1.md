@@ -17,3 +17,9 @@ This journal entry serves as a documentation of my progress throughout assignmen
 - Started formatting the table. I used grep to isolate the Series1_NHBE samples (3 Mock, 3 Infected).
 - Checked for duplicate gene symbols and NA values. Luckily, the authors gave us a pretty clean table with HGNC symbols already mapped. **ID Mapping not needed!**
 - Looking at the initial boxplot, the distributions were all over the place with tons of zeros. Used `filterByExpr` in **edgeR**. It cut the gene list down from ~21k to ~12k. It feels like a lot was removed, but the "noise" is gone now.
+
+# Feb 07 - Normalisation
+
+- Applied TMM normalization. The pre-norm density plot was a mess—the peaks didn't line up at all.
+- My samples separated perfectly by condition in MDS plot. Mock samples are at the bottom left, and Infected are on the right. No outliers to remove, which is a relief.
+
