@@ -11,3 +11,9 @@ This journal entry serves as a documentation of my progress throughout assignmen
 - Found GSE147507 (Blanco-Melo et al., 2020). The paper is huge—it has ferrets, human cell lines, and patient lung samples.
 - Decided to focus only on the NHBE (Series 1) samples.
 - Spent way too much time wrestling with getGEOSuppFiles(). Eventually realized the authors uploaded a massive human count matrix for all their experiments combined, so I had to figure out how to pull just the 6 samples I needed.
+
+# Feb 06 - Data Cleaning
+
+- Started formatting the table. I used grep to isolate the Series1_NHBE samples (3 Mock, 3 Infected).
+- Checked for duplicate gene symbols and NA values. Luckily, the authors gave us a pretty clean table with HGNC symbols already mapped. **ID Mapping not needed!**
+- Looking at the initial boxplot, the distributions were all over the place with tons of zeros. Used `filterByExpr` in **edgeR**. It cut the gene list down from ~21k to ~12k. It feels like a lot was removed, but the "noise" is gone now.
