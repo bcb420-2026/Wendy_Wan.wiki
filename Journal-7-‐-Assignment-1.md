@@ -23,3 +23,9 @@ This journal entry serves as a documentation of my progress throughout assignmen
 - Applied TMM normalization. The pre-norm density plot was a mess—the peaks didn't line up at all.
 - My samples separated perfectly by condition in MDS plot. Mock samples are at the bottom left, and Infected are on the right. No outliers to remove, which is a relief.
 
+# Feb 09 - DE Analysis
+
+- Ran the Quasi-Likelihood (QL) pipeline. I chose this because the rubric asks for a "rigorous" approach, and QL is better for small sample sizes.
+- The volcano plot is heavily skewed to the right. Almost everything is up-regulated. This makes sense for a viral "cytokine storm".
+- Found 109 statistically significant differentially expressed genes.
+- For the heatmap, the Z-score scaling really shows the contrast. The "Infected" replicates look like a solid block of red compared to the blue "Mock" baseline.
