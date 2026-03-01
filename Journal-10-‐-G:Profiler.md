@@ -19,3 +19,17 @@ G:Profiler performs a gene-set enrichment analysis using a hypergeometric test (
 
 * **Significance threshold**: set to `Benjamini-Hochberg FDR`
 * **User threshold**: select 0.05 to return only pathways that are significant (FDR < 0.05).
+    * _If g:Profiler does not return any results increase the threshold (0.1, then 1) to check that g:Profiler is running successfully but there are simply no significant results for your query._
+
+**Under Data Sources Tab**:
+* Unselect all gene-set databases by clicking the `clear all` button.
+* **Gene Ontology category**: check GO `Biological Process` and `No electronic GO annotations`(discard less reliable GO annotations that are not manually reviewed).
+    * If G:Profiler does not return any results, uncheck the No electronic GO annotation option to expand annotations used in the test.
+* **Biological pathways category**: check `Reactome` and check `WikiPathways`.
+
+### Post-Analysis Message
+![message example](https://baderlab.github.io/CBW_Pathways_2024/Module2/gprofiler/images/gp4.png)
+
+If the above message appears after clicking 'Run Query' - _Select the Ensembl ID with the most GO annotations (all)_, then do the following:
+* For each ambiguous gene, select its correct mapping. Ambiguous mapping is often caused by multiple Ensembl ids for a given gene and are easy to resolve as a user.
+* Rerun query.
