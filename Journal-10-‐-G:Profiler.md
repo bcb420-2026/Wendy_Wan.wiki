@@ -2,11 +2,11 @@ _Estimated: 2h, Actual: , Start Date: 2025-03-01, End Date: 2025-03-01_
 
 ## About
 
-This entry follows the exploration of using the [G:Profiler](https://biit.cs.ut.ee/gprofiler/gost) website to perform an Over-Representation Analysis (ORA) from the [tutorial provided](https://baderlab.github.io/CBW_Pathways_2024/gprofiler-lab.html).
+This entry follows the exploration of using the [g:Profiler](https://biit.cs.ut.ee/gprofiler/gost) website to perform an Over-Representation Analysis (ORA) from the [tutorial provided](https://baderlab.github.io/CBW_Pathways_2024/gprofiler-lab.html).
 
 # What is G:Profiler?
 
-G:Profiler performs a gene-set enrichment analysis using a hypergeometric test (Fisher’s exact test) with the option to consider the ranking of the genes in the calculation of the enrichment significance (minimum hypergeometric test).
+g:Profiler performs a gene-set enrichment analysis using a hypergeometric test (Fisher’s exact test) with the option to consider the ranking of the genes in the calculation of the enrichment significance (minimum hypergeometric test).
 
 ## Input Query
 
@@ -24,7 +24,7 @@ G:Profiler performs a gene-set enrichment analysis using a hypergeometric test (
 ****Under Data Sources Tab****:
 * Unselect all gene-set databases by clicking the `clear all` button.
 * ****Gene Ontology category****: check GO `Biological Process` and `No electronic GO annotations`(discard less reliable GO annotations that are not manually reviewed).
-    * If G:Profiler does not return any results, uncheck the No electronic GO annotation option to expand annotations used in the test.
+    * If g:Profiler does not return any results, uncheck the No electronic GO annotation option to expand annotations used in the test.
 * ****Biological pathways category****: check `Reactome` and check `WikiPathways`.
 
 ### Post-Analysis Message
@@ -53,5 +53,30 @@ __Tip: Change the max Term size from 10000 to ****250**** and the min Term size 
 
 ## Saving the Results
 
-Select ``GEM`` in the __Detailed Results__ panel to save the results in a text file in the ****Generic Enrichment Map**** format to be used downstream for visualisation in ``Cytoscape``
+Select ``GEM`` in the __Detailed Results__ panel to save the results in a text file in the ****Generic Enrichment Map**** format to be used downstream for visualisation in ``Cytoscape``.
+
+## Get gmt file
+
+1. ****Download pathway database files****: Click on the _combined name.gmt link_ to download a file named `combined name.gmt` containing a pathway database gmt file with all the available sources.
+
+2. ****Concatenate GO:BP, Reactome and WikiPathways gmt files****: 
+` cat hsapiens.GO:BP.name.gmt hsapiens.REAC.name.gmt hsapiens.WP.name.gmt > hsapiens.pathways.name.gmt
+`
+
+## Record g:Profiler version
+
+In future publications, using the enrichment results, it is important to note the methods and the version of software used for any analysis. Additionally, to verify and re-run the analysis, it is important to use the same version as the initial analysis. Visit g:Profiler's [Archives](https://biit.cs.ut.ee/gprofiler/page/archives) page to revisit previous versions.
+
+The g:Profiler version can be found:
+* At the bottom of overview tab the version is listed
+* Click on the Query Info tab to see all the parameters, including the g:Profiler version, used for the analysis
+
+_Notes: Deciphering the version from the listed tag e111_eg58_p18_b51d8f08: e111 - Ensembl version 111, eg56 - Ensembl genomes version 58_
+
+_Tip: Embed it in the g:Profiler geneset file name used for the analysis. Instead of naming the file `hsapiens.pathways.name.gmt`, name it `hsapiens.pathways_e111_eg58_p18_b51d8f08.name.gmt`_
+
+** Loading and using a custom .gmt file and running the query
+
+Uploading a custom gmt file enables us to use alternate pathway data sources not available in g:Profiler.
+
 
