@@ -1,8 +1,8 @@
-_Estimated: 2h, Actual: 4h, Start Date: 2025-03-01, End Date: 2025-03-01_
+_Estimated: 2h, Actual: 5h, Start Date: 2025-03-01, End Date: 2025-03-01_
 
 ## About
 
-This entry follows the exploration of using the [g:Profiler](https://biit.cs.ut.ee/gprofiler/gost) website to perform an Over-Representation Analysis (ORA) from the [tutorial provided](https://baderlab.github.io/CBW_Pathways_2024/gprofiler-lab.html).
+This entry follows the exploration of using the [g:Profiler](https://biit.cs.ut.ee/gprofiler/gost) website to perform an Over-Representation Analysis (ORA) from the [tutorial provided](https://baderlab.github.io/CBW_Pathways_2024/gprofiler-lab.html) as well as answers to the BCB420 g:Profiler [homework assignment](#homework-assignment).
 
 # What is G:Profiler?
 
@@ -87,37 +87,49 @@ The following analysis will use this list of genes, [genelist.txt](https://githu
 
 ## What is the top term returned in each data source?
 
-The top 5 terms returned from each dataset:
+The top term returned from each dataset:
 
-### GO:Biological Processes
-1. leukocyte proliferation
-2. mononuclear cell proliferation
-3. lymphocyte proliferation
-4. regulation of leukocyte proliferation
-5. regulation of mononuclear cell proliferation
+1. GO:Biological Processes: **Immune system process**
 
-### Reactome
-1. Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell
-2. Interferon gamma signaling
-3. Antigen processing-Cross presentation
-4. Generation of second messenger molecules
-5. TCR signaling
+2. Reactome: **Immune System**
 
-### Wiki pathways
-1. Allograft rejection
-2. TYROBP causal network in microglia
-3. Extrafollicular and follicular B cell activation by SARS CoV 2
-4. Microglia pathogen phagocytosis pathway
-5. Type II interferon signaling
+3. Wiki pathways: **Allograft rejection**
 
+## How many genes are in each of the above genesets returned?
 
+The number of genes in each of the top 5 genesets from each dataset:
 
-## How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
+1. GO:Biological Processes: **Immune system process** contains 2871 genes
+
+2. Reactome: **Immune System** contains 2085 genes
+
+3. Wiki pathways: **Allograft rejection** contains 88 genes
+
 ## How many genes from our query are found in the above genesets?
-Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+
+1. GO:Biological Processes: **Immune system process** contains 292 genes from our query
+
+2. Reactome: **Immune System** contains 220 genes from our query
+
+3. Wiki pathways: **Allograft rejection** contains 32 genes from our query
+
+## Changing geneset size settings
+
+After changing the g:Profiler settings so that the returned genesets are between 5 and 200 genes in size, the results changed. Now the top term returned from each dataset is:
+
+1. GO:Biological Processes: **positive regulation of T cell mediated cytotoxicity**
+
+2. Reactome: **Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell**
+
+3. Wiki pathways: **Allograft rejection**
 
 ## Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 
-## Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+The four molecular expression subtypes of high-grade serous ovarian cancer (HGSOC), as identified by The Cancer Genome Atlas (TCGA), are immunoreactive, mesenchymal, differentiated, and proliferative. I believe this list represents the immunoreactive subtype.
+
+## Bonus
+The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
+
+The TFEC gene is not found in any of the pathways returned by g:Profiler for our query. It's associated with 
 
 
