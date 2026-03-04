@@ -77,12 +77,35 @@ I'm given the ranked list comparing mesenchymal and immunoreactive ovarian cance
 1. **mesenchymal vs immuno rank file**: This file contains the scores of all the genes, `(-log10(pvalue) * sign(logFC))`, calculated from differential expression results. 
 2. **genesets from the Baderlab geneset**: This file is the pathway database, which contains gene-sets obtained from MsigDB-c2 and Hallmarks, NCI, Biocarta, IOB, Netpath, HumanCyc, Reactome, Panther, Pathbank, WikiPathways and the Gene Ontology (GO) databases.
 3. ** maximum geneset size of 200**: Excludes larger sets
-4. **minimum geneset size of 15**: Includes smaller sets
-5. **gene set permutation**: The number of times that the genesets will be randomised to create a null distribution to calculate the FDR.
+4. **minimum geneset size of 15**: Includes moderately small sets
+5. **gene set permutation**: The number of times that the gene sets will be randomised to create a null distribution to calculate the FDR.
 
 ## What is the top gene set returned for the Mesenchymal subtype? What is the top gene set returned for the Immunoreactive subtype? 
 
-For each of the genesets answer the following questions:
-1. What is its p-value, ES, NES and FDR associated with it?
-2. How many genes are in its leading edge?
-3. What is the top gene associated with this geneset?
+The top gene set returned for the Mesenchymal subtype is **HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION**. And the top gene set returned for the Immunoreactive subtype is **HALLMARK_INTERFERON_ALPHA_RESPONSE**.
+
+### What is its p-value, ES, NES and FDR associated with it?
+
+**HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION**
+* **p-value**: 0.000
+* **ES**: 0.86
+* **NES**: 2.57
+* **FDR**: 0.000
+
+**HALLMARK_INTERFERON_ALPHA_RESPONSE**
+* **p-value**: 0.000
+* **ES**: -0.85
+* **NES**: -2.92
+* **FDR**: 0.000
+
+### How many genes are in its leading edge?
+
+**HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION**: There are 85 genes (152 \* 0.56) in its leading edge.
+
+**HALLMARK_INTERFERON_ALPHA_RESPONSE**: There are 59 genes (82 \* 0.72) in its leading edge.
+
+### What is the top gene associated with this geneset?
+
+**HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION**: FBN1
+
+**HALLMARK_INTERFERON_ALPHA_RESPONSE**: PROCR
