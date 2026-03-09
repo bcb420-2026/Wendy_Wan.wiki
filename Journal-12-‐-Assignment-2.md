@@ -46,3 +46,21 @@ The difference is quite big between an ORA, which found 772 upregulated and 0 do
 ## Reflecting on the GSEA
 
 GSEA feels much more robust because it uses all 12,039 genes instead of just my "best" 109. It’s a bit finicky to get the CLI working in the Rmd, but the index.html report it spits out is much more detailed than the g:Profiler output.
+
+# Cytoscape Visualization
+
+When I first hit "Build" on the EnrichmentMap, I was met with a huge network. Since the SARS-CoV-2 inflammatory signal is so interconnected, the initial network contained thousands of overlapping edges and hundreds of nodes. It was nearly impossible to see where one biological process ended and another began. and differentiate between them.
+
+Dealing with this amount of data required a lot of manual alteration. I spent a significant amount of time adjusting the similarity cutoff. Moving it from 0.375 to 0.6 to get rid of a lot of unnecessary edges. I also deleted dozens of unlabelled duos, trios, and singleton nodes that were just generic terms in order to highlight the more important pathways in the final figure.
+
+## Changing Labels
+
+The default AutoAnnotate labels were pretty frustrating at first. Labels like "8 cascade toll" or "degradation expression" required me to look more in-depth into the clusters. Forexample, "8 cascade" referred to TLR8 sensing of viral RNA. Therefore, I had to manually rename these clusters to make them more relevant to my analysis.
+
+## No downregulated pathways:
+
+It was also a bit confusing at first to see zero blue nodes in the map. I realised that the suppressed pathways simply just don't reach the statistical significance needed for the map.
+
+# Reflection
+
+Overall, this assignment was interesting, especially when collapsing the enrichment map into the summary network. It brought more meaning to not just the differentially expressed genes. A frustrating and time consuming aspct of the project was the lack of clarity in the A2 instructions. There were many overlapping questions and references to old assignments that we did not have in this year's syllabus. Another issue was the outdated tool Cytoscape. It lacked proper documentation to quickly pick up how to fully use the application. making the visualisation section of the assignment an unexpectedly time-consuming part.
