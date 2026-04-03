@@ -1,3 +1,11 @@
+_Estimated: 1h, Actual: 2h
+
+# About
+
+This journal entry serves as a documentation of my progress throughout assignment 1 that are not able to be communicated in the final Rmd notebook that is submitted.
+
+## Data Selection Process
+
 - Initially wanted a dataset associated with DCIS, but the one I chose unfortunately did not have a citation upon Professor Isserlin's review. 
 - Then, started looking for a dataset. I knew I wanted something related to SARS-CoV-2 because it’s basically defined our lives for the last few years.
 - Found GSE147507 (Blanco-Melo et al., 2020). The paper is huge—it has ferrets, human cell lines, and patient lung samples.
