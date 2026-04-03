@@ -12,10 +12,22 @@ Read the following entries to my journal:
 
 ### Homework Assignments:
 
-* [[Docker]]
-* [[R Basics]]
-* [[GEO Exploration]]
+* [[HW ‐ Account Setup and Docker]]
+* [[HW ‐ R Basics]]
+* [[HW ‐ GEO Exploration]]
+* [[HW ‐ Data Selection]]
+* [[HW ‐ Annotation Sources]]
+* [[HW ‐ G:Profiler]]
+* [[HW ‐ GSEA]]
 
 ### Assignment Documentation:
 
-### R Notes:
+* [[Assignment 1]]
+* [[Assignment 2]]
+* [[Assignment 3]]
+
+### Other Entries:
+
+* [[Entry ‐ Normalisation]]
+* [[Entry ‐ Identifier Mapping]]
+* [[Entry ‐ Differential Expression]]
