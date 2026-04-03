@@ -1,1 +1,5 @@
-((((GSE) AND("2016/01/01"[PDAT] : "2026/12/31"[PDAT]) AND Homo sapiens[porgn] AND DCIS AND Expression profiling)) 
+- Initially wanted a dataset associated with DCIS, but the one I chose unfortunately did not have a citation upon Professor Isserlin's review. 
+- Then, started looking for a dataset. I knew I wanted something related to SARS-CoV-2 because it’s basically defined our lives for the last few years.
+- Found GSE147507 (Blanco-Melo et al., 2020). The paper is huge—it has ferrets, human cell lines, and patient lung samples.
+- Decided to focus only on the NHBE (Series 1) samples.
+- Spent way too much time wrestling with getGEOSuppFiles(). Eventually realized the authors uploaded a massive human count matrix for all their experiments combined, so I had to figure out how to pull just the 6 samples I needed.
